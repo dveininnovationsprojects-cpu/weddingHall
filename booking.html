@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Booking Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<style>
+/* Base Material Icons Styling */
+.material-symbols-outlined {
+    font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24
+}
+
+/* PURE CSS HAMBURGER MENU LOGIC */
+#menu-toggle:checked ~ nav {
+    /* Show the navigation when the checkbox is checked (on mobile) */
+    display: flex; 
+}
+@media (min-width: 768px) { /* md breakpoint */
+    /* Always show the navigation on desktop/tablet */
+    #menu-toggle:checked ~ nav {
+        display: flex;
+    }
+}
+</style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0A77A7",
+              "background-light": "#0A0E18",
+              "background-dark": "#0A0E18",
+              "accent-secondary": "#C6B289",
+              "text-main": "#EAEAEA",
+              "text-subtle": "#b0b0b0",
+              "input-bg": "#151923",
+              "input-border": "#313642"
+            },
+            fontFamily: {
+              "display": ["Playfair Display", "serif"],
+              "body": ["Montserrat", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-dark font-body text-text-main">
+<div class="relative flex min-h-screen w-full flex-col">
+<div class="sticky top-0 z-50 border-b border-solid border-b-input-border/50 bg-background-dark/80 backdrop-blur-sm">
+    <div class="flex items-center justify-between whitespace-nowrap px-4 py-3 sm:px-8 md:px-16 lg:px-24">
+        
+        <div class="flex items-center gap-4 text-text-main">
+            <a href="index.html" class="flex items-center gap-4 text-text-main">
+                <div class="size-5 text-accent-secondary">
+                <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                <path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z" fill="currentColor"></path>
+                </svg>
+                </div>
+                <h2 class="font-display text-lg font-bold leading-tight tracking-wide text-text-main">Aethelred Manor</h2>
+            </a>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" class="hidden peer" />
+
+        <label for="menu-toggle" class="md:hidden text-text-main cursor-pointer p-2">
+            <span class="material-symbols-outlined text-3xl">menu</span>
+        </label>
+        
+        <nav class="
+            hidden peer-checked:flex 
+            flex-col absolute top-full left-0 right-0 
+            bg-background-dark/95 shadow-lg md:shadow-none 
+            p-6 space-y-4 
+            md:flex md:flex-row md:static md:p-0 md:space-y-0
+            md:items-center md:justify-end md:gap-9
+        ">
+            <a class="text-base md:text-sm font-medium leading-normal text-text-subtle transition-colors hover:text-text-main" href="gallery.html">Gallery</a>
+            <a class="text-base md:text-sm font-medium leading-normal text-text-subtle transition-colors hover:text-text-main" href="packages.html">Packages</a>
+            <a class="text-base md:text-sm font-medium leading-normal text-text-main" href="locations.html">Contact</a>
+            
+            </nav>
+    </div>
+</div>
+
+<main class="flex-1">
+<section class="@container">
+<div class="flex min-h-[480px] flex-col items-center justify-center gap-6 bg-cover bg-center bg-no-repeat p-4" data-alt="A soft-focus, atmospheric shot of a grand ballroom with chandeliers" style='background-image: linear-gradient(rgba(10, 14, 24, 0.8) 0%, rgba(10, 14, 24, 0.95) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDW80BwdboohBAtmP9OtO2Ub2g2jdtaC8-Y2GqanmvUn3LoNns5Y8mVjc-uCyTTQWsbWFyWUNWg14OrwNgrTzMSAFD6WHE10KIbaoqmBqnQ5ekZeYv0Xbd6fWx3I1BUDweM5B2byueLO_O4ZoowAdkUz1lz-x5rlXdamIymy4tlipznaddcRlSYJoBm-dvKMLCwbFuJkDjv2-eP1VTz-bG1MGO_i7jDEtSwsP7ygT76zcwjcn-FzSSMOh-Xa6-rHmyEnaY-aGDRC68");'>
+<div class="flex flex-col gap-2 text-center">
+<h1 class="font-display text-4xl font-bold leading-tight tracking-wide text-text-main @[480px]:text-5xl">
+                            Request a Consultation
+                        </h1>
+<p class="font-body text-sm font-normal leading-normal text-text-subtle @[480px]:text-base">
+                            Begin your story with us. Fill out the form below to inquire about your event.
+                        </p>
+</div>
+</div>
+</section>
+<section class="mx-auto w-full max-w-4xl px-4 py-16 sm:px-6 lg:px-8">
+<div class="rounded-lg bg-input-bg/40 p-8 shadow-2xl md:p-12">
+<h2 class="font-display text-3xl font-bold leading-tight tracking-wide text-text-main">Event Details</h2>
+<div class="mb-10 mt-2 h-px w-20 bg-accent-secondary"></div>
+<form class="grid grid-cols-1 gap-x-8 gap-y-8 md:grid-cols-2">
+<label class="flex flex-col">
+<p class="font-body text-sm font-medium leading-normal text-text-subtle pb-2">Full Name</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-input-border bg-input-bg p-[15px] text-base font-normal leading-normal text-text-main placeholder:text-text-subtle/50 focus:border-primary focus:outline-0 focus:ring-1 focus:ring-primary h-14" placeholder="Enter your full name" type="text" value=""/>
+</label>
+<label class="flex flex-col">
+<p class="font-body text-sm font-medium leading-normal text-text-subtle pb-2">Email Address</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-input-border bg-input-bg p-[15px] text-base font-normal leading-normal text-text-main placeholder:text-text-subtle/50 focus:border-primary focus:outline-0 focus:ring-1 focus:ring-primary h-14" placeholder="Enter your email address" type="email" value=""/>
+</label>
+<label class="flex flex-col">
+<p class="font-body text-sm font-medium leading-normal text-text-subtle pb-2">Phone Number</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-input-border bg-input-bg p-[15px] text-base font-normal leading-normal text-text-main placeholder:text-text-subtle/50 focus:border-primary focus:outline-0 focus:ring-1 focus:ring-primary h-14" placeholder="Enter your phone number" type="tel" value=""/>
+</label>
+<label class="flex flex-col">
+<p class="font-body text-sm font-medium leading-normal text-text-subtle pb-2">Event Date</p>
+<div class="relative">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-input-border bg-input-bg p-[15px] text-base font-normal leading-normal text-text-main placeholder:text-text-subtle/50 focus:border-primary focus:outline-0 focus:ring-1 focus:ring-primary h-14" placeholder="Select a date" type="date" value=""/>
+</div>
+</label>
+<label class="flex flex-col">
+<p class="font-body text-sm font-medium leading-normal text-text-subtle pb-2">Number of Guests</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-input-border bg-input-bg p-[15px] text-base font-normal leading-normal text-text-main placeholder:text-text-subtle/50 focus:border-primary focus:outline-0 focus:ring-1 focus:ring-primary h-14" min="1" placeholder="e.g., 150" type="number" value=""/>
+</label>
+<label class="flex flex-col">
+<p class="font-body text-sm font-medium leading-normal text-text-subtle pb-2">Event Type</p>
+<div class="relative">
+<select class="form-select w-full appearance-none rounded-lg border border-input-border bg-input-bg p-[15px] text-base text-text-main focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary h-14">
+<option>Wedding</option>
+<option>Corporate Gala</option>
+<option>Private Celebration</option>
+<option>Charity Event</option>
+<option>Other</option>
+</select>
+<span class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-text-subtle">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</div>
+</label>
+<label class="flex flex-col md:col-span-2">
+<p class="font-body text-sm font-medium leading-normal text-text-subtle pb-2">Additional Details or Questions</p>
+<textarea class="form-textarea flex w-full min-w-0 flex-1 resize-y overflow-hidden rounded-lg border border-input-border bg-input-bg p-[15px] text-base font-normal leading-normal text-text-main placeholder:text-text-subtle/50 focus:border-primary focus:outline-0 focus:ring-1 focus:ring-primary min-h-32" placeholder="Tell us more about your vision for the event..."></textarea>
+</label>
+<div class="md:col-span-2">
+<button class="flex min-w-[84px] w-full max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-5 py-3 text-base font-bold leading-normal tracking-wide text-white transition-opacity hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-dark h-12">
+<span class="truncate">Submit Inquiry</span>
+</button>
+</div>
+</form>
+</div>
+</section>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Montserrat:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 300,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0A77A7",
+              "secondary": "#C6B289",
+              "background-light": "#f5f7f8", /* Fallback, not used in dark mode */
+              "background-dark": "#0A0E18",
+              "text-light": "#EAEAEA",
+            },
+            fontFamily: {
+              "display": ["Playfair Display", "serif"],
+              "body": ["Montserrat", "sans-serif"],
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-dark font-body text-text-light">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 flex w-full justify-center border-b border-solid border-white/10 bg-background-dark/80 backdrop-blur-md">
+<div class="flex w-full max-w-[1280px] items-center justify-between whitespace-nowrap px-10 py-4">
+<div class="flex items-center gap-3">
+<div class="size-6 text-secondary">
+<svg fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L1 9l4 2.18v6.32L12 22l7-4.5V11.18L23 9 12 2zm0 2.45L19.05 9 12 12.55 4.95 9 12 4.45zM7 12.18v4.37l-2-1.12V11.06l2 1.12zm10 3.25L15 16.5v-4.37l2 1.12v3.25zm-3-1.12l-2 1.11-2-1.11v-2.23l2 1.12 2-1.12v2.23z"></path></svg>
+</div>
+<h2 class="font-display text-xl font-bold leading-tight tracking-wide text-white">Aethelred Estates</h2>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium leading-normal text-text-light hover:text-secondary" href="index.html">Home</a>
+<a class="text-sm font-medium leading-normal text-text-light hover:text-secondary" href="gallery.html">Gallery</a>
+<a class="text-sm font-medium leading-normal text-text-light hover:text-secondary" href="packages.html">Packages</a>
+<a class="text-sm font-medium leading-normal text-text-light hover:text-secondary" href="client.html">client</a>
+<a class="text-sm font-medium leading-normal text-secondary" href="services.html">service</a>
+<a class="text-sm font-medium leading-normal text-text-light hover:text-secondary" href="locations.html">Contact</a>
+</nav>
+<a class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary text-white text-sm font-bold leading-normal tracking-wide transition-colors hover:bg-primary/90" href="booking.html">
+<span class="truncate">Booking</span>
+</a>
+</div>
+</header>
+<main class="flex flex-1 flex-col items-center">
+<div class="flex w-full max-w-[1280px] flex-1 flex-col px-10">
+<!-- HeroSection -->
+<section class="relative flex min-h-[60vh] flex-col items-center justify-center gap-6 rounded-b-xl bg-cover bg-center bg-no-repeat py-20 text-center" data-alt="Dimly lit, elegant event space with warm lighting and floral arrangements on tables." style='background-image: linear-gradient(rgba(10, 14, 24, 0.8) 0%, rgba(10, 14, 24, 0.6) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDylRvsIkAfAjBIX4YYF9JwUvubVQbE2BvTECs4_VPEKDYCO29uqo6prHSUON3rY3prvB4RgvJpf-3_54AOH3zsRcwpj9f-6I3GpPzXOeXR7W7FF9itKhmxtKWArv1gPtFRQDFGoxsg-jFJKP7M8Aormx-wegJJLeDB7xR6VPYTLg302N44dZt5J-iiBhjm2Qw_3c1GDiGJv8XcGsy3mvUTMS4WXP1ixK4vR3wrxvufcLIhywJg3JzAmGBNUbckC2uMzIv4oPjf0eI");'>
+<div class="flex flex-col items-center gap-4">
+<h1 class="font-display text-5xl font-bold leading-tight text-white md:text-6xl lg:text-7xl">Unparalleled Services &amp; Amenities</h1>
+<p class="max-w-3xl text-base font-normal leading-relaxed text-text-light md:text-lg">Experience bespoke luxury and flawless execution. We are dedicated to making your event an unforgettable masterpiece.</p>
+</div>
+<a class="mt-4 flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-8 bg-primary text-white text-base font-bold leading-normal tracking-wide transition-colors hover:bg-primary/90" href="booking.html">
+<span class="truncate">Book a Tour</span>
+</a>
+</section>
+<!-- Amenities Section -->
+<section class="py-20 lg:py-28">
+<!-- SectionHeader -->
+<div class="flex justify-center pb-12">
+<h2 class="font-display text-4xl font-bold leading-tight text-white">Our Key Amenities</h2>
+</div>
+<!-- TextGrid -->
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-white/5 p-6 transition-all hover:border-secondary/50 hover:bg-white/10">
+<span class="material-symbols-outlined text-4xl text-secondary">ac_unit</span>
+<div class="flex flex-col gap-1">
+<h3 class="font-body text-lg font-bold leading-tight text-white">Climate Control</h3>
+<p class="text-sm font-normal leading-normal text-text-light/70">Advanced air conditioning and heating systems ensure guest comfort in any season.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-white/5 p-6 transition-all hover:border-secondary/50 hover:bg-white/10">
+<span class="material-symbols-outlined text-4xl text-secondary">local_parking</span>
+<div class="flex flex-col gap-1">
+<h3 class="font-body text-lg font-bold leading-tight text-white">Valet Parking</h3>
+<p class="text-sm font-normal leading-normal text-text-light/70">Convenient and secure valet services for all your guests.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-white/5 p-6 transition-all hover:border-secondary/50 hover:bg-white/10">
+<span class="material-symbols-outlined text-4xl text-secondary">wifi</span>
+<div class="flex flex-col gap-1">
+<h3 class="font-body text-lg font-bold leading-tight text-white">High-Speed Wi-Fi</h3>
+<p class="text-sm font-normal leading-normal text-text-light/70">Seamless, high-speed internet connectivity throughout the entire venue.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-white/5 p-6 transition-all hover:border-secondary/50 hover:bg-white/10">
+<span class="material-symbols-outlined text-4xl text-secondary">power</span>
+<div class="flex flex-col gap-1">
+<h3 class="font-body text-lg font-bold leading-tight text-white">Full Power Backup</h3>
+<p class="text-sm font-normal leading-normal text-text-light/70">Uninterrupted power supply guarantees your event runs smoothly.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-white/5 p-6 transition-all hover:border-secondary/50 hover:bg-white/10">
+<span class="material-symbols-outlined text-4xl text-secondary">settings_input_hdmi</span>
+<div class="flex flex-col gap-1">
+<h3 class="font-body text-lg font-bold leading-tight text-white">State-of-the-Art AV</h3>
+<p class="text-sm font-normal leading-normal text-text-light/70">Professional-grade audiovisual equipment for presentations and entertainment.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-white/5 p-6 transition-all hover:border-secondary/50 hover:bg-white/10">
+<span class="material-symbols-outlined text-4xl text-secondary">diamond</span>
+<div class="flex flex-col gap-1">
+<h3 class="font-body text-lg font-bold leading-tight text-white">Bridal Suite</h3>
+<p class="text-sm font-normal leading-normal text-text-light/70">A private, luxurious space for the bridal party to prepare and relax.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-white/5 p-6 transition-all hover:border-secondary/50 hover:bg-white/10">
+<span class="material-symbols-outlined text-4xl text-secondary">soup_kitchen</span>
+<div class="flex flex-col gap-1">
+<h3 class="font-body text-lg font-bold leading-tight text-white">Commercial Kitchen</h3>
+<p class="text-sm font-normal leading-normal text-text-light/70">A fully-equipped, professional kitchen for your catering team's needs.</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-white/5 p-6 transition-all hover:border-secondary/50 hover:bg-white/10">
+<span class="material-symbols-outlined text-4xl text-secondary">accessible</span>
+<div class="flex flex-col gap-1">
+<h3 class="font-body text-lg font-bold leading-tight text-white">Accessibility Features</h3>
+<p class="text-sm font-normal leading-normal text-text-light/70">Our venue is fully accessible to accommodate all of your guests.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTASection -->
+<section class="flex flex-col items-center justify-center gap-6 py-20 text-center lg:py-28">
+<div class="flex flex-col items-center gap-3">
+<h2 class="font-display text-4xl font-bold leading-tight text-white lg:text-5xl">Begin Planning Your Perfect Event</h2>
+<p class="max-w-3xl text-base font-normal leading-normal text-text-light/80 lg:text-lg">Contact us today to reserve your date and discover the pinnacle of luxury service.</p>
+</div>
+<div class="mt-5 flex justify-center">
+<a class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-8 bg-secondary text-background-dark text-base font-bold leading-normal tracking-wide transition-colors hover:bg-secondary/90" href="booking.html">
+<span class="truncate">Book Now</span>
+</a>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="flex justify-center border-t border-solid border-white/10 bg-background-dark">
+<div class="flex w-full max-w-[1280px] flex-col items-center justify-between gap-6 px-10 py-8 text-center sm:flex-row sm:text-left">
+<p class="text-sm text-text-light/60">© 2024 Aethelred Estates. All Rights Reserved.</p>
+<div class="flex items-center gap-6">
+<a class="text-sm text-text-light/60 hover:text-secondary" href="#">Privacy Policy</a>
+<a class="text-sm text-text-light/60 hover:text-secondary" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

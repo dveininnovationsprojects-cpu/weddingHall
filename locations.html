@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Location &amp; Inquiry Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&amp;family=Playfair+Display:wght@700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0A77A7",
+                        "secondary": "#C6B289",
+                        "background-light": "#f5f7f8", // Fallback, design is dark
+                        "background-dark": "#0A0E18",
+                        "text-light": "#EAEAEA"
+                    },
+                    fontFamily: {
+                        "display": ['"Playfair Display"', 'serif'],
+                        "body": ['"Montserrat"', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-dark font-body text-text-light">
+<div class="relative flex min-h-screen w-full flex-col">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center px-4 sm:px-8 md:px-20 lg:px-40 py-5">
+<div class="layout-content-container flex w-full max-w-[960px] flex-1 flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-secondary/20 px-6 py-4">
+<div class="flex items-center gap-4">
+<h2 class="font-display text-xl font-bold leading-tight tracking-wide text-white">Luxe Estate</h2>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium leading-normal text-white/80 hover:text-secondary" href="index.html">Home</a>
+<a class="text-sm font-medium leading-normal text-white/80 hover:text-secondary" href="gallery.html">Gallery</a>
+<a class="text-sm font-medium leading-normal text-white/80 hover:text-secondary" href="packages.html">Packages</a>
+<a class="text-sm font-medium leading-normal text-white/80 hover:text-secondary" href="client.html">Clients</a>
+<a class="text-sm font-medium leading-normal text-white/80 hover:text-secondary" href="services.html">Services</a>
+<a class="text-sm font-medium leading-normal text-secondary" href="locations.html">Contact</a>
+</nav>
+<button class="hidden min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-4 h-10 text-sm font-bold leading-normal tracking-[0.015em] text-white transition-colors hover:bg-primary/90 md:flex">
+<span class="truncate">Booking</span>
+</button>
+</header>
+<main class="flex flex-1 flex-col gap-10 md:gap-16 pt-12 pb-20 px-4 md:px-0">
+<div class="flex flex-wrap justify-start gap-3 p-4">
+<h1 class="font-display text-5xl md:text-6xl font-bold leading-tight tracking-tight text-white">Connect With Us</h1>
+</div>
+<div class="flex px-4 py-3">
+<div class="w-full h-[500px] bg-center bg-no-repeat bg-cover rounded-lg object-cover" data-alt="A stylized, dark-themed map showing the location of the Luxe Estate." data-location="Prestige City" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB0lzQL2q3PN0hvAh1hsA5_26FWE_tKqoPoFbuaNXBjEusKd0QKuOxy9Tac1jhbkEP3js4rgL2M2OzEvrnoYNVSL2D-vzfYwK67OR9FL_x5phVFLrvLF-8VlFYWelFtiNpqUEvPTgaUWVeFv7jaOO0G4rpyRBd_Q1LWenHd04qrUb0I5CrUsK0RQ4n0JD8vYgnF7aWCd0Ip55Uni6_5sj_q_kMDIgHwhuepiVy2xahj1pFczHWyRgGmcxzo55bWpHWqG3fjBXhsmQM');"></div>
+</div>
+<div class="grid grid-cols-1 gap-12 md:grid-cols-2 md:gap-8 p-4">
+<div class="flex flex-col">
+<h2 class="font-display text-3xl font-bold leading-tight tracking-tight text-white">Our Location &amp; Details</h2>
+<div class="mt-6 grid grid-cols-1 gap-y-4 border-t border-t-secondary/20 pt-6">
+<div class="grid grid-cols-[auto_1fr] gap-x-4">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-white/5">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+</div>
+<div>
+<p class="text-sm font-medium leading-normal text-secondary">Address</p>
+<p class="mt-1 text-sm font-normal leading-normal text-text-light">123 Luxury Lane, Prestige City, PC 45678</p>
+</div>
+</div>
+<div class="grid grid-cols-[auto_1fr] gap-x-4">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-white/5">
+<span class="material-symbols-outlined text-secondary">call</span>
+</div>
+<div>
+<p class="text-sm font-medium leading-normal text-secondary">Phone</p>
+<p class="mt-1 text-sm font-normal leading-normal text-text-light">+1 (234) 567-8901</p>
+</div>
+</div>
+<div class="grid grid-cols-[auto_1fr] gap-x-4">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-white/5">
+<span class="material-symbols-outlined text-secondary">mail</span>
+</div>
+<div>
+<p class="text-sm font-medium leading-normal text-secondary">Email</p>
+<p class="mt-1 text-sm font-normal leading-normal text-text-light">inquiries@luxeestate.com</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col justify-center gap-6">
+<p class="text-base leading-relaxed text-white/80">We invite you to reach out to schedule a private tour or to begin planning your unforgettable event at our exclusive venue.</p>
+<div class="flex flex-col gap-4 sm:flex-row md:flex-col">
+<a class="flex flex-1 items-center justify-center gap-3 rounded-lg bg-primary h-12 px-6 text-base font-bold text-white transition-colors hover:bg-primary/90" href="tel:+12345678901">
+<span class="material-symbols-outlined">call</span>
+<span>Call Us Directly</span>
+</a>
+<a class="flex flex-1 items-center justify-center gap-3 rounded-lg border border-secondary bg-transparent h-12 px-6 text-base font-bold text-secondary transition-colors hover:bg-secondary/10" href="mailto:inquiries@luxeestate.com">
+<span class="material-symbols-outlined">mail</span>
+<span>Send an Email</span>
+</a>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</div>
+</div>
+</body></html>

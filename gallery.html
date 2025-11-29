@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400..900&amp;family=Montserrat:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0A77A7",
+              "secondary": "#C6B289",
+              "background-light": "#F5F7F8",
+              "background-dark": "#0A0E18",
+              "text-light": "#EAEAEA",
+            },
+            fontFamily: {
+              "display": ["Playfair Display", "serif"],
+              "body": ["Montserrat", "sans-serif"],
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-dark font-body text-text-light">
+<div class="relative min-h-screen w-full flex flex-col items-center">
+<!-- TopNavBar -->
+<header class="w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between border-b border-white/10 py-4">
+<div class="flex items-center gap-4">
+<div class="size-6 text-secondary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_330)">
+<path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clippath id="clip0_6_330"><rect fill="white" height="48" width="48"></rect></clippath>
+</defs>
+</svg>
+</div>
+<h2 class="text-xl font-bold font-display tracking-wide">Elysian Estates</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium tracking-wider hover:text-secondary transition-colors" href="index.html">Home</a>
+<a class="text-sm font-medium tracking-wider text-secondary" href="gallery.html">Gallery</a>
+<a class="text-sm font-medium tracking-wider hover:text-secondary transition-colors" href="packages.html">Packages</a>
+<a class="text-sm font-medium tracking-wider hover:text-secondary transition-colors" href="client.html">clients</a>
+<a class="text-sm font-medium tracking-wider hover:text-secondary transition-colors" href="services.html">service</a>
+<a class="text-sm font-medium tracking-wider hover:text-secondary transition-colors" href="locations.html">Contact</a>
+<a class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary text-white text-sm font-bold tracking-wider hover:bg-opacity-90 transition-colors" href="booking.html">
+<span>Booking</span>
+</a>
+</nav>
+</div>
+</header>
+<main class="w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+<!-- PageHeading -->
+<div class="text-center mb-12">
+<h1 class="text-5xl md:text-7xl font-display font-bold">Gallery</h1>
+<p class="mt-4 text-lg text-text-light/70">Explore the opulence and serenity of our exclusive venue</p>
+</div>
+<!-- Tabs -->
+<div class="w-full mb-10">
+<div class="flex justify-center border-b border-white/10 gap-4 md:gap-10">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-primary text-white pb-3 pt-2 px-2" href="#">
+<p class="text-sm font-bold tracking-wider">All</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-text-light/70 hover:text-white pb-3 pt-2 px-2 transition-colors" href="#">
+<p class="text-sm font-bold tracking-wider">Halls</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-text-light/70 hover:text-white pb-3 pt-2 px-2 transition-colors" href="#">
+<p class="text-sm font-bold tracking-wider">Gardens</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-text-light/70 hover:text-white pb-3 pt-2 px-2 transition-colors" href="#">
+<p class="text-sm font-bold tracking-wider">Decor</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-text-light/70 hover:text-white pb-3 pt-2 px-2 transition-colors" href="#">
+<p class="text-sm font-bold tracking-wider">Dining</p>
+</a>
+</div>
+</div>
+<!-- ImageGrid -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="grid gap-4">
+<div>
+<div class="w-full bg-center bg-no-repeat bg-cover rounded-lg aspect-[3/4]" data-alt="Grand ballroom with crystal chandeliers and floral arrangements" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB4vuL-WqNSV4AU0CcPgLxSf7jiWkNYKoDT16IGUrYGhqfz1qtpCWbuYQ1tmUS1VJSylUzicK9pHLuffsIGA2GmMo_c1wOYdhQZgu7g4ANcXHi64HVT9PDJr5o_W4AzKvt6yVAfHZ-UBY8H3_VzO2bWhIOKbv75uuTnh7RpyG-Wq_N1z0PeLJL3WBuE1R-9ABKxH-bZLP40iz_M4HkapaTgg_kbLaPhiTmSbT4hBqLF4bJuYOHULFnhwZrbIEeugTc3UDh6rNfXtjo");'></div>
+</div>
+<div>
+<div class="w-full bg-center bg-no-repeat bg-cover rounded-lg aspect-[4/3]" data-alt="Elegant table setting with golden cutlery and white roses" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDdGCbO4jv_EDWlmKD8KPlEHj4meaGrrmKol77zgLqsjljNdtFvUZefSfmDZQFbggCuLhVju6PPLhzO4QUuxzLPj6mlESDpbWbDYQkKfCPGIqQ-qi30vgJAR-VN6nOQE3tKfOK2uJie7u19loTBoUIKvdTYENTRBz5dLF76SgLEhLYFlPc1Wj8rMMMgGwM9vTF4dfg6qoZGblh2YpVbbZPHxYIRoXDWUoMNNy00T3ads89jJyBhwzgmcWihWWlAyN8S1f_VkPKDw_E");'></div>
+</div>
+</div>
+<div class="grid gap-4">
+<div>
+<div class="w-full bg-center bg-no-repeat bg-cover rounded-lg aspect-[4/3]" data-alt="Manicured garden with a stone fountain under a blue sky" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDofM8LrMHo3niaJspQoYqAnk8Sh1p3g6NLcaWXdxGo-Eg1JBxqj_wDzsKHRP25Jv8aneu8ApYUiarHUxtL4TikfmgG_BJ5SEx8qa9Nhy2Dj3rtoObuEmnD2PgJGcz9HC836s9X6Dg7Nl5lXfTPSgP-amhtgqrmTZHXIepi-S0Le__ElKkJ_PoxyMvD0Yc4TcMHZ9cK7XyKz26edN99Bf_Ub7OCYQkylFSVMk-GLbvhAftV79962FZE-aot2VHl_1GLt4v0cRAAZfE");'></div>
+</div>
+<div>
+<div class="w-full bg-center bg-no-repeat bg-cover rounded-lg aspect-[3/4]" data-alt="Bride and groom walking through a sunlit courtyard" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBRGfWt8XLYoKKrYtqMT-T8A4KUG_vbSsDvzcosrRygfZv9WkT9tlir9C2ndszVNbbpypAOhcWRtHERxagWKSsVE61Tz7WTT5jj_93ojtNBJIme9T2s_3kreo2zpAtJxpjfbUm9dJ1TGY8BTRKrh4U6JYCory_wL4-UxgbLqaovcxyMNZY14pSEJIig1leTCePwAAQarsrG_8Ai8TgXmwdek58CGT6nbIy3l26hc938qwk53HwtMjd5kuquw8f7-L9S869ei4HWAKI");'></div>
+</div>
+</div>
+<div class="grid gap-4">
+<div>
+<div class="w-full bg-center bg-no-repeat bg-cover rounded-lg aspect-[3/4]" data-alt="Close-up of a luxurious wedding cake with intricate details" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDRxOeBkLOu1d1zx7gvNE9S5rnB8IZ2pXp5GNUduPKxpfJ9Rm9sZwhGIbJI0NmcuYxLvXUcv5snAtzeuzOyFRl0kjVkrUGf27VvQUbpWC8KXvfJt8wPhtkD14ENLLC6rgekp9ktUJNG7z3-R87z96KMJYBAhZcXHx4DDvVxDwCoRiOYglcUcG8WsmvX7yFaImDY4WNhV-4Y0RTCvzu8uJgetceUUex8OH9eZQMQxC0VlnNVOYU3ecBJ1BkLa-Iua5xdsGsGIKDwnRA");'></div>
+</div>
+<div>
+<div class="w-full bg-center bg-no-repeat bg-cover rounded-lg aspect-[4/3]" data-alt="Outdoor ceremony setup with white chairs and a floral arch" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCgSdJIA-D3a3niv84AsIyWszQe1jwG2zZeVrSw9MB72mpebfW4fctcZ7tjclhSSS4_WDB6MWsMv2XybumlGn2bNnGdiR1OZGEgZE2SAGEGejge7wbEOOWS0xL8kMPWR4bCzHVDG0OlQB-ljDMv3t2LDETwWhW_MXkuiDWx756wO9Wono0tN7WioROK6EF3uL73H545HhXtRIwlRQYdGrBZm_CUmCwTTpxKtBf7uOC6piFx0sMN4VIvg8s03deybPblYvhKf8xxLwM");'></div>
+</div>
+</div>
+<div class="grid gap-4">
+<div>
+<div class="w-full bg-center bg-no-repeat bg-cover rounded-lg aspect-[4/3]" data-alt="Gourmet dining plates served at an event" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDTuY8PNpQZhOO_KsbN-RQgoFrH3ot48Ku0XDD6zHSqWzc3nHCve_4eV-niUdF7IJSb786RnVfLQXotWuWKqU7kUDKoKDWPo4ETz2Gj5UXAYST0O5sWW25HqR9PBJRtFJZGksTA2DLRoTBy_Cg5l3e7xKqOCyT1-jKGckbdKUJFKsic4OX7k9-0wONcoYFHQ_ug0FKzoBMw_GqirE7m_ZHQls6UJfBZ54nzVe5_s7RbkPg9b0hd93c4Rz7DbpKsOZ0MQ5crI7gLXoI");'></div>
+</div>
+<div>
+<div class="w-full bg-center bg-no-repeat bg-cover rounded-lg aspect-[3/4]" data-alt="Interior shot of a serene hall with high ceilings and large windows" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDStwnWbgU8LBjUDIHVFf1YT90GyLXXRr2jhXh0YnefA1IYgqkEQMvUvvTyyiK8BTK34wRBqylbjRx5nBBWFZumLhCdxIRuYUxovcxuDjykMWVC4Ir0UM8pdRxFObDe5g2Z5fMdfHpygSd6cnRyOIcu2AoeQzu0TJsa6op33LFwGdKHRmzqM0g1epA5_Ar5v8zOxby416vL2aWFJMhqeZL0I08DjRrEw_wlY4Bn8aB0_HRaFzHOEUepPLJOFOnY4reex-DD__KykOU");'></div>
+</div>
+</div>
+</div>
+</main>
+<!-- FAB -->
+<div class="fixed bottom-8 right-8 z-50">
+<a class="flex cursor-pointer items-center justify-center overflow-hidden rounded-full h-16 w-16 bg-secondary text-background-dark shadow-lg hover:bg-opacity-90 transition-colors" href="locations.html">
+<span class="material-symbols-outlined !text-3xl">mail</span>
+</a>
+</div>
+</div>
+</body></html>

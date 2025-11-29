@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Home Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400..900&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+/* Base Material Icons Styling */
+.material-symbols-outlined {
+    font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24
+}
+
+/* * PURE CSS HAMBURGER MENU LOGIC 
+* This uses a hidden checkbox to toggle the visibility of the nav menu.
+*/
+#menu-toggle:checked ~ nav {
+    /* Show the navigation when the checkbox is checked (on mobile) */
+    display: flex; 
+}
+@media (min-width: 1024px) {
+    /* Always show the navigation on desktop */
+    #menu-toggle:checked ~ nav {
+        display: flex;
+    }
+}
+</style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0A77A7",
+              "secondary": "#C6B289",
+              "background-light": "#f5f7f8",
+              "background-dark": "#0A0E18",
+              "text-light": "#EAEAEA",
+            },
+            fontFamily: {
+              "display": ["Playfair Display", "serif"],
+              "body": ["Montserrat", "sans-serif"],
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-dark font-body text-text-light">
+<div class="relative flex min-h-screen w-full flex-col">
+<div class="sticky top-0 z-50 bg-background-dark/80 backdrop-blur-sm border-b border-solid border-white/10">
+    <div class="flex items-center justify-between whitespace-nowrap px-4 py-4 lg:px-10">
+        <div class="flex items-center gap-4 text-text-light">
+            <div class="text-secondary">
+                <span class="material-symbols-outlined text-4xl">castle</span>
+            </div>
+            <h2 class="text-text-light text-xl font-bold font-display leading-tight tracking-wide">Serene Venues</h2>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" class="hidden peer" />
+
+        <label for="menu-toggle" class="lg:hidden text-text-light cursor-pointer p-2">
+            <span class="material-symbols-outlined text-3xl">menu</span>
+        </label>
+
+        <nav class="
+            hidden peer-checked:flex 
+            flex-col absolute top-full left-0 right-0 
+            bg-background-dark/95 shadow-lg lg:shadow-none 
+            p-6 space-y-4 
+            lg:flex lg:flex-row lg:static lg:p-0 lg:space-y-0
+            lg:items-center lg:justify-end lg:flex-1 lg:gap-8
+        ">
+            <div class="flex flex-col lg:flex-row items-start lg:items-center gap-4 lg:gap-9">
+                <a class="text-text-light text-base lg:text-sm font-medium leading-normal hover:text-secondary transition-colors" href="index.html">Home</a>
+                <a class="text-text-light text-base lg:text-sm font-medium leading-normal hover:text-secondary transition-colors" href="gallery.html">Gallery</a>
+                <a class="text-text-light text-base lg:text-sm font-medium leading-normal hover:text-secondary transition-colors" href="packages.html">Packages</a>
+                <a class="text-text-light text-base lg:text-sm font-medium leading-normal hover:text-secondary transition-colors" href="locations.html">Contact</a>
+                <a class="text-text-light text-base lg:text-sm font-medium leading-normal hover:text-secondary transition-colors" href="client.html">Client</a>
+                <a class="text-text-light text-base lg:text-sm font-medium leading-normal hover:text-secondary transition-colors" href="services.html">Services</a>
+            </div>
+            
+            <a class="flex w-full lg:w-auto min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors mt-4 lg:mt-0" href="booking.html">
+                <span class="truncate">Booking</span>
+            </a>
+        </nav>
+    </div>
+</div>
+
+<main class="flex-grow">
+<section class="relative">
+<div class="@container">
+<div class="flex min-h-[calc(100vh-80px)] flex-col gap-6 bg-cover bg-center bg-no-repeat items-center justify-center p-4 text-center" data-alt="A grand, serene wedding venue at dusk with fairy lights" style='background-image: linear-gradient(rgba(10, 14, 24, 0.6) 0%, rgba(10, 14, 24, 0.8) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBET260Baeh9M8dRN4A9_x7JgXQ3YJDwoWpw-VtW79AMov_rWJwLBwR2qd2wWL6AWM-98ESsV0FBBHqW46fe_kZicB2-3wL3Qn9YvZpZ6ZyPsJ92ec7g2NXkN5AOBjkZA7obxxgVttxxfsCxHUNE-ZmPGFaCCxXvNWevA-PB8W1OPo1foUjFdSUnr7QgSIrglYOVU2VBVyP6gYQBxeGMv_YStWxI-qkwd2AssVSSNp37AFe6u8ROq64VkdFPabtUYVvWC9Vz88Ch7s");'>
+<div class="flex flex-col gap-4">
+<h1 class="text-text-light text-6xl font-display font-bold leading-tight tracking-tight @[480px]:text-7xl">
+                                Experience Unparalleled Luxury
+                            </h1>
+<h2 class="text-text-light text-lg font-normal leading-normal max-w-2xl mx-auto @[480px]:text-xl">
+                                Create unforgettable memories at our exclusive, serene venue, where your story becomes a timeless celebration.
+                            </h2>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-background-dark py-24 sm:py-32">
+<div class="mx-auto max-w-7xl px-6 lg:px-8">
+<div class="mx-auto max-w-2xl lg:text-center">
+<h2 class="text-base font-semibold leading-7 text-primary font-body">A Legacy of Exquisite Events</h2>
+<p class="mt-2 text-4xl font-bold font-display tracking-tight text-text-light sm:text-5xl">Discover What Sets Us Apart</p>
+<p class="mt-6 text-lg leading-8 text-text-light/80">
+                    From breathtaking scenery to bespoke packages, every detail is meticulously crafted to perfection. Explore the cornerstones of the Serene Venues experience.
+                  </p>
+</div>
+<div class="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-none">
+<div class="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-3">
+<div class="flex flex-col">
+<div class="relative aspect-[4/3] w-full overflow-hidden rounded-lg">
+<a href="gallery.html"><img class="h-full w-full object-cover hover:opacity-90 transition-opacity" data-alt="Elegant table setting at an evening wedding reception" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwjZSBnYHN11i3wR2LDzdGnlSb8gxz-xTkwydLzdt-nccvnDleqib1iSeKXk8gfvvbWfKbSrsUDOK1G_CLfLp9-4r3M-cf5xqon4mbzKCpqy4yf90kD1kraeQz55dC_mNKZWbXUjDvuPY6LycF_YMcYiLn5WPgZIMzVYaDkeuqmo6YSpRtF9a9oS61FImNjupjgfKf5V3BfjyMV4WCNZaekHn1fUNyM6abCpIDg44mqefTw3jVVStV2DSktPR3I8eoU8IVVw-_LF0"/></a>
+</div>
+<h3 class="mt-6 text-2xl font-display font-semibold leading-8 text-text-light"><a href="gallery.html" class="hover:text-secondary transition-colors">Our Gallery</a></h3>
+<p class="mt-2 flex-auto text-base leading-7 text-text-light/80">A visual journey through our most memorable weddings and corporate events. Let the moments inspire you.</p>
+</div>
+<div class="flex flex-col">
+<div class="relative aspect-[4/3] w-full overflow-hidden rounded-lg">
+<a href="packages.html"><img class="h-full w-full object-cover hover:opacity-90 transition-opacity" data-alt="Lush green gardens of the venue with a water feature" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIRM7vOQZeRPuPtj2f1pvosGdUuX7-b9x8N5CllE52uV34uQF6bUtGeM5MmCMRROEng8oQ3yjxboCIV-haiQOH3naEb1-No95AEz7n3mP6BjM5LsnBeyXppB8dW6xt60wTqisjVJbtSGpykoHDXe5U_EZOl3E5xmYLEYKwqCGr0oFuiY7Hb1KYzZ_3NUb9QX0iTlhCxH617ca76-vGcbM9vdkFAYNSNEgfuComXBgGmVD6eg_4S3beeJdx1lAoSzwaMR80dv7U3zU"/></a>
+</div>
+<h3 class="mt-6 text-2xl font-display font-semibold leading-8 text-text-light"><a href="packages.html" class="hover:text-secondary transition-colors">Luxury Packages</a></h3>
+<p class="mt-2 flex-auto text-base leading-7 text-text-light/80">Explore our bespoke, all-inclusive packages tailored to deliver a seamless and opulent luxury experience.</p>
+</div>
+<div class="flex flex-col">
+<div class="relative aspect-[4/3] w-full overflow-hidden rounded-lg">
+<a href="client.html"><img class="h-full w-full object-cover hover:opacity-90 transition-opacity" data-alt="A happy couple sharing a laugh during their wedding ceremony" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTLadymKog1WQ0IrBCOBti50F7QkXr9joz9SRuZv_c4MI3MQhyzn8FmFYAPYDlt3z3WfI25bY2Df9g57-2pUU5tBB1tYymIOa3pdCESkvb2DK1VU8W1ubP0mcWWTNhRdZN__lhhwC7rMw3uQ6nR3GRGYQsev-kyEldb-eYkWTzRfU9-gRypl-aRB5aTuJbSayzn2NifCzAVcqe1CcpzSvS3Ae_H9t_BXgK4WeUXncD-ucqWMvFB13OArbUoIQs0Ls_BRK-rc0KlTo"/></a>
+</div>
+<h3 class="mt-6 text-2xl font-display font-semibold leading-8 text-text-light"><a href="client.html" class="hover:text-secondary transition-colors">Client Testimonials</a></h3>
+<p class="mt-2 flex-auto text-base leading-7 text-text-light/80">Hear from our discerning clients who have celebrated their most cherished special moments with us.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="relative isolate overflow-hidden bg-background-dark px-6 py-24 sm:py-32 lg:px-8">
+<div class="absolute inset-0 -z-10 bg-cover bg-center" data-alt="Abstract view of venue architecture at night" style='background-image: linear-gradient(rgba(10, 14, 24, 0.9) 0%, rgba(10, 14, 24, 0.9) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBdcOgM0Mya9kcd1aQ8Zvzr3tazKoi3tpKmZktG3-aEgXKGGkTliWGoO4tN_GRIic8Plt9NulCLRy4RfvVI9YjebH6do30esy_HBV7Rgi7tTFOH2KDfm2XV_vtErQ7P1HNC3LEBenfJ92p223r_j7qxJYVTUZJcLmP6qTMl70YfHj0Z52Qh3sduq-5FcpQaf51WBpHvWMJVI41ijvdJ36RUsdzIGp7K6r5MaP-mclLL16JGfbJQ4oF7bzaV9jUhLG1qZWeEMdrpI5s")'></div>
+<div class="mx-auto max-w-2xl text-center">
+<h2 class="text-4xl font-bold font-display tracking-tight text-text-light sm:text-5xl">Your Unforgettable Story Begins Here</h2>
+<p class="mx-auto mt-6 max-w-xl text-lg leading-8 text-text-light/80">
+                  The first step towards your dream event is to experience the magic for yourself. Schedule a private viewing to explore the serenity and grandeur of our venue in person.
+                </p>
+<div class="mt-10 flex items-center justify-center gap-x-6">
+<a class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors" href="booking.html">
+<span class="truncate">Book a Tour</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-black/20 border-t border-white/10">
+<div class="mx-auto max-w-7xl overflow-hidden px-6 py-12 lg:px-8">
+<nav aria-label="Footer" class="-mb-6 columns-2 sm:flex sm:justify-center sm:space-x-12">
+<div class="pb-6">
+<a class="text-sm leading-6 text-text-light/80 hover:text-secondary" href="gallery.html">Gallery</a>
+</div>
+<div class="pb-6">
+<a class="text-sm leading-6 text-text-light/80 hover:text-secondary" href="packages.html">Packages</a>
+</div>
+<div class="pb-6">
+<a class="text-sm leading-6 text-text-light/80 hover:text-secondary" href="client.html">Testimonials</a>
+</div>
+<div class="pb-6">
+<a class="text-sm leading-6 text-text-light/80 hover:text-secondary" href="locations.html">Contact</a>
+</div>
+</nav>
+<p class="mt-10 text-center text-xs leading-5 text-text-light/60">© 2024 Serene Venues. All rights reserved.</p>
+</div>
+</footer>
+<div class="fixed bottom-5 right-5 z-50">
+<a class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-16 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] min-w-0 gap-3 pl-5 pr-6 shadow-lg hover:bg-primary/90 transition-colors" href="booking.html">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="truncate">Book a Tour</span>
+</a>
+</div>
+</div>
+</body></html>
